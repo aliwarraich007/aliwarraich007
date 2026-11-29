@@ -95,30 +95,30 @@ Have a project in mind? I'm open to freelance and contract work.
 ## Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C488%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C489%20hrs%2016%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%204%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-30.95%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-30.97%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                1522 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
-🌆 Daytime                12116 commits       ██████████░░░░░░░░░░░░░░░   38.39 % 
-🌃 Evening                11216 commits       █████████░░░░░░░░░░░░░░░░   35.54 % 
+🌆 Daytime                12117 commits       ██████████░░░░░░░░░░░░░░░   38.39 % 
+🌃 Evening                11217 commits       █████████░░░░░░░░░░░░░░░░   35.54 % 
 🌙 Night                  6703 commits        █████░░░░░░░░░░░░░░░░░░░░   21.24 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   4952 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Tuesday                  5202 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
+Tuesday                  5203 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
 Wednesday                5112 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
 Thursday                 5652 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
 Friday                   4198 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
 Saturday                 3468 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
-Sunday                   2973 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
+Sunday                   2974 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
 ```
 
 
@@ -128,20 +128,20 @@ Sunday                   2973 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-C#                       9 hrs 50 mins       ██████████████████████░░░   86.67 % 
-Other                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   08.97 % 
-UXML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-USS                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+C#                       10 hrs 59 mins      ██████████████████████░░░   87.89 % 
+Other                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
+UXML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
+USS                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
+Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 54 mins       █████████████████░░░░░░░░   69.56 % 
-Visual Studio            2 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   24.36 % 
-Rider                    41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
+VS Code                  7 hrs 54 mins       ████████████████░░░░░░░░░   63.22 % 
+Visual Studio            3 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   31.26 % 
+Rider                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
 
 💻 Operating System: 
-Mac                      8 hrs 35 mins       ███████████████████░░░░░░   75.64 % 
-Windows                  2 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   24.36 % 
+Mac                      8 hrs 35 mins       █████████████████░░░░░░░░   68.74 % 
+Windows                  3 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   31.26 % 
 ```
 
 🤖 **AI Coding This Week** 
