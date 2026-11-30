@@ -95,7 +95,7 @@ Have a project in mind? I'm open to freelance and contract work.
 ## Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C489%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C490%20hrs%2051%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%204%20mins-blue?style=flat)
 
@@ -128,20 +128,20 @@ Sunday                   2975 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-C#                       10 hrs 59 mins      ██████████████████████░░░   87.89 % 
-Other                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
-UXML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
-USS                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
+C#                       11 hrs 20 mins      ██████████████████████░░░   88.22 % 
+Other                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 % 
+UXML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+USS                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
 Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 54 mins       ████████████████░░░░░░░░░   63.22 % 
-Visual Studio            3 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   31.26 % 
-Rider                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
+VS Code                  7 hrs 54 mins       ███████████████░░░░░░░░░░   61.45 % 
+Visual Studio            4 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   33.18 % 
+Rider                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
 
 💻 Operating System: 
-Mac                      8 hrs 35 mins       █████████████████░░░░░░░░   68.74 % 
-Windows                  3 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   31.26 % 
+Mac                      8 hrs 35 mins       █████████████████░░░░░░░░   66.82 % 
+Windows                  4 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   33.18 % 
 ```
 
 🤖 **AI Coding This Week** 
