@@ -128,20 +128,16 @@ Sunday                   2975 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-C#                       11 hrs 20 mins      ██████████████████████░░░   88.22 % 
-Other                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 % 
-UXML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
-USS                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+C#                       7 hrs 46 mins       ██████████████████████░░░   89.10 % 
+Other                    57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.90 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 54 mins       ███████████████░░░░░░░░░░   61.45 % 
-Visual Studio            4 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   33.18 % 
-Rider                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
+VS Code                  4 hrs 35 mins       █████████████░░░░░░░░░░░░   52.66 % 
+Visual Studio            4 hrs 8 mins        ████████████░░░░░░░░░░░░░   47.34 % 
 
 💻 Operating System: 
-Mac                      8 hrs 35 mins       █████████████████░░░░░░░░   66.82 % 
-Windows                  4 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   33.18 % 
+Mac                      4 hrs 35 mins       █████████████░░░░░░░░░░░░   52.66 % 
+Windows                  4 hrs 8 mins        ████████████░░░░░░░░░░░░░   47.34 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -163,5 +159,5 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on November 30, 2026 UTC
+ Last Updated on December 01, 2026 UTC
 <!--END_SECTION:waka-->
