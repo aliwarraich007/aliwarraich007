@@ -95,30 +95,30 @@ Have a project in mind? I'm open to freelance and contract work.
 ## Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C494%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C494%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2033%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-30.98%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-30.97%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                1522 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
 🌆 Daytime                12117 commits       ██████████░░░░░░░░░░░░░░░   38.39 % 
-🌃 Evening                11220 commits       █████████░░░░░░░░░░░░░░░░   35.55 % 
+🌃 Evening                11218 commits       █████████░░░░░░░░░░░░░░░░   35.54 % 
 🌙 Night                  6706 commits        █████░░░░░░░░░░░░░░░░░░░░   21.25 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   4953 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Tuesday                  5204 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
-Wednesday                5115 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+Tuesday                  5203 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
+Wednesday                5112 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
 Thursday                 5652 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
-Friday                   4198 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+Friday                   4200 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
 Saturday                 3468 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
-Sunday                   2975 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
+Sunday                   2975 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
 ```
 
 
@@ -128,36 +128,36 @@ Sunday                   2975 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-C#                       3 hrs               ███████████░░░░░░░░░░░░░░   45.95 % 
-TypeScript               2 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   32.54 % 
-HTML                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
-Markdown                 32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+C#                       2 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   40.55 % 
+TypeScript               2 hrs 21 mins       █████████░░░░░░░░░░░░░░░░   34.84 % 
+HTML                     52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
+Markdown                 32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
 CSS                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
 
 🔥 Editors: 
-Visual Studio            3 hrs               ███████████░░░░░░░░░░░░░░   45.95 % 
-Antigravity IDE          2 hrs 30 mins       ██████████░░░░░░░░░░░░░░░   38.47 % 
-VS Code                  54 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.00 % 
-Cline Cli                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+Antigravity IDE          2 hrs 57 mins       ███████████░░░░░░░░░░░░░░   43.77 % 
+Visual Studio            2 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   40.55 % 
+VS Code                  57 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
+Cline Cli                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
 Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 💻 Operating System: 
-Mac                      3 hrs 31 mins       ██████████████░░░░░░░░░░░   54.05 % 
-Windows                  3 hrs               ███████████░░░░░░░░░░░░░░   45.95 % 
+Mac                      4 hrs 1 min         ███████████████░░░░░░░░░░   59.45 % 
+Windows                  2 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   40.55 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 26 mins (37.44%)
+⏱ AI Coding Time: 2 hrs 29 mins (36.78%)
 
-✍️ 0 lines written by AI, 398 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 411 lines written by hand (0.0% AI-written)
 
-🔤 42,919,166 Input Tokens, 139,517 Output Tokens
+🔤 43,143,763 Input Tokens, 140,933 Output Tokens
 
-💵 $254.41 Estimated AI Cost This Week
+💵 $255.63 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 111 AI Prompts
+🧠 9 AI Sessions, 114 AI Prompts
 
 Antigravityide           0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -165,17 +165,17 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 676 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
+📄 Detailed Prompter — average 666 characters per prompt
+🔁 Iterative Prompter — average 13 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               38 repos            ███████████████░░░░░░░░░░   60.32 % 
+TypeScript               37 repos            ███████████████░░░░░░░░░░   58.73 % 
 JavaScript               8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.70 % 
-C#                       5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
+C#                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
 CSS                      3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
 ShaderLab                1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 ```
@@ -183,5 +183,5 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on December 03, 2026 UTC
+ Last Updated on December 04, 2026 UTC
 <!--END_SECTION:waka-->
