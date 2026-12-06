@@ -95,9 +95,9 @@ Have a project in mind? I'm open to freelance and contract work.
 ## Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C496%20hrs%205%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C497%20hrs%2057%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2042%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-31.48%20million%20lines%20of%20code-blue?style=flat)
 
@@ -128,36 +128,36 @@ Sunday                   2994 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-C#                       3 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   41.88 % 
-TypeScript               2 hrs 49 mins       █████████░░░░░░░░░░░░░░░░   35.48 % 
-HTML                     1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
-Markdown                 32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
-CSS                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+TypeScript               3 hrs 23 mins       ██████████░░░░░░░░░░░░░░░   38.99 % 
+C#                       2 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   25.14 % 
+HTML                     1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   11.53 % 
+YAML                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
+Markdown                 32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
 
 🔥 Editors: 
-Antigravity IDE          3 hrs 5 mins        ██████████░░░░░░░░░░░░░░░   38.73 % 
-Visual Studio            2 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   34.39 % 
-VS Code                  2 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
-Cline Cli                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+Antigravity IDE          4 hrs 49 mins       ██████████████░░░░░░░░░░░   55.47 % 
+VS Code                  2 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
+Visual Studio            1 hr 35 mins        █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
+Cline Cli                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 💻 Operating System: 
-Mac                      5 hrs 14 mins       ████████████████░░░░░░░░░   65.61 % 
-Windows                  2 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   34.39 % 
+Mac                      7 hrs 6 mins        ████████████████████░░░░░   81.72 % 
+Windows                  1 hr 35 mins        █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 29 mins (31.19%)
+⏱ AI Coding Time: 2 hrs 37 mins (30.2%)
 
-✍️ 0 lines written by AI, 537 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 789 lines written by hand (0.0% AI-written)
 
-🔤 43,143,763 Input Tokens, 140,933 Output Tokens
+🔤 44,902,614 Input Tokens, 149,163 Output Tokens
 
-💵 $255.63 Estimated AI Cost This Week
+💵 $265.72 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 114 AI Prompts
+🧠 10 AI Sessions, 126 AI Prompts
 
 Antigravityide           0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -165,7 +165,7 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 666 characters per prompt
+📄 Detailed Prompter — average 656 characters per prompt
 🔁 Iterative Prompter — average 13 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
