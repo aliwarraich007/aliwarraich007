@@ -95,30 +95,30 @@ Have a project in mind? I'm open to freelance and contract work.
 ## Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C501%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C504%20hrs%2026%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2042%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-34.31%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.56%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1559 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
-🌆 Daytime                12537 commits       ██████████░░░░░░░░░░░░░░░   38.70 % 
-🌃 Evening                11455 commits       █████████░░░░░░░░░░░░░░░░   35.36 % 
-🌙 Night                  6846 commits        █████░░░░░░░░░░░░░░░░░░░░   21.13 % 
+🌞 Morning                1590 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
+🌆 Daytime                12938 commits       ██████████░░░░░░░░░░░░░░░   39.00 % 
+🌃 Evening                11683 commits       █████████░░░░░░░░░░░░░░░░   35.21 % 
+🌙 Night                  6967 commits        █████░░░░░░░░░░░░░░░░░░░░   21.00 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   5036 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-Tuesday                  5314 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
-Wednesday                5232 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
-Thursday                 5797 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
-Friday                   4310 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
-Saturday                 3562 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
-Sunday                   3146 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+Monday                   5198 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
+Tuesday                  5376 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+Wednesday                5356 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
+Thursday                 5927 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
+Friday                   4430 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+Saturday                 3632 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.95 % 
+Sunday                   3259 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
 ```
 
 
@@ -128,28 +128,28 @@ Sunday                   3146 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-TypeScript               4 hrs 18 mins       ██████████░░░░░░░░░░░░░░░   40.43 % 
-YAML                     2 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   19.04 % 
-HTML                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
-JSON                     52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
-C#                       41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
+TypeScript               4 hrs 18 mins       ████████░░░░░░░░░░░░░░░░░   31.69 % 
+YAML                     3 hrs 12 mins       ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
+C#                       2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
+HTML                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.38 % 
+JSON                     52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
 
 🔥 Editors: 
-Antigravity IDE          8 hrs 2 mins        ███████████████████░░░░░░   75.53 % 
-VS Code                  2 hrs 30 mins       ██████░░░░░░░░░░░░░░░░░░░   23.50 % 
-Cline Cli                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Antigravity IDE          9 hrs 40 mins       ██████████████████░░░░░░░   71.12 % 
+VS Code                  3 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   28.13 % 
+Cline Cli                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 Operating System: 
-Mac                      10 hrs 39 mins      █████████████████████████   100.00 % 
+Mac                      13 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 37 mins (24.67%)
+⏱ AI Coding Time: 2 hrs 37 mins (19.34%)
 
-✍️ 0 lines written by AI, 1,273 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,574 lines written by hand (0.0% AI-written)
 
 🔤 44,902,614 Input Tokens, 149,163 Output Tokens
 
@@ -181,5 +181,5 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on December 07, 2026 UTC
+ Last Updated on December 08, 2026 UTC
 <!--END_SECTION:waka-->
