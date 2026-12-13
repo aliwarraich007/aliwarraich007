@@ -128,40 +128,40 @@ Sunday                   3259 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-TypeScript               4 hrs 30 mins       ███████░░░░░░░░░░░░░░░░░░   28.85 % 
-C#                       3 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   22.56 % 
-YAML                     3 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   20.53 % 
-JSON                     1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
-Bash                     1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
+TypeScript               3 hrs 56 mins       ███████░░░░░░░░░░░░░░░░░░   28.70 % 
+C#                       3 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   25.64 % 
+YAML                     2 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
+JSON                     55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+Bash                     47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
 
 🔥 Editors: 
-Antigravity IDE          10 hrs 28 mins      █████████████████░░░░░░░░   67.01 % 
-VS Code                  5 hrs 9 mins        ████████░░░░░░░░░░░░░░░░░   32.99 % 
+Antigravity IDE          8 hrs 42 mins       ████████████████░░░░░░░░░   63.33 % 
+VS Code                  5 hrs 2 mins        █████████░░░░░░░░░░░░░░░░   36.67 % 
 
 💻 Operating System: 
-Mac                      15 hrs 37 mins      █████████████████████████   100.00 % 
+Mac                      13 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 26 mins (9.22%)
+⏱ AI Coding Time: 1 hr 18 mins (9.46%)
 
-✍️ 0 lines written by AI, 1,749 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,408 lines written by hand (0.0% AI-written)
 
-🔤 31,356,431 Input Tokens, 107,703 Output Tokens
+🔤 27,894,802 Input Tokens, 91,400 Output Tokens
 
-💵 $184.64 Estimated AI Cost This Week
+💵 $164.78 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 113 AI Prompts
+🧠 3 AI Sessions, 89 AI Prompts
 
 Antigravityide           0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 1,070 characters per prompt
-🔁 Iterative Prompter — average 28 prompts per session
+📄 Detailed Prompter — average 1,206 characters per prompt
+🔁 Iterative Prompter — average 30 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -178,5 +178,5 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on December 12, 2026 UTC
+ Last Updated on December 13, 2026 UTC
 <!--END_SECTION:waka-->
