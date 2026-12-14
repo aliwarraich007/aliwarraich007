@@ -128,26 +128,26 @@ Sunday                   3259 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-TypeScript               3 hrs 56 mins       ███████░░░░░░░░░░░░░░░░░░   28.70 % 
-C#                       3 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   25.64 % 
-YAML                     2 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
-JSON                     55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
-Bash                     47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
+C#                       3 hrs 25 mins       ████████░░░░░░░░░░░░░░░░░   33.59 % 
+TypeScript               3 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   29.69 % 
+YAML                     1 hr 10 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Bash                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+CSS                      30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
 
 🔥 Editors: 
-Antigravity IDE          8 hrs 42 mins       ████████████████░░░░░░░░░   63.33 % 
-VS Code                  5 hrs 2 mins        █████████░░░░░░░░░░░░░░░░   36.67 % 
+Antigravity IDE          5 hrs 29 mins       █████████████░░░░░░░░░░░░   53.76 % 
+VS Code                  4 hrs 43 mins       ████████████░░░░░░░░░░░░░   46.24 % 
 
 💻 Operating System: 
-Mac                      13 hrs 45 mins      █████████████████████████   100.00 % 
+Mac                      10 hrs 12 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 18 mins (9.46%)
+⏱ AI Coding Time: 1 hr 18 mins (12.74%)
 
-✍️ 0 lines written by AI, 1,408 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 829 lines written by hand (0.0% AI-written)
 
 🔤 27,894,802 Input Tokens, 91,400 Output Tokens
 
@@ -178,5 +178,5 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on December 13, 2026 UTC
+ Last Updated on December 14, 2026 UTC
 <!--END_SECTION:waka-->
