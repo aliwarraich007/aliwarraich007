@@ -95,7 +95,7 @@ Have a project in mind? I'm open to freelance and contract work.
 ## Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C525%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C527%20hrs%2011%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-9%20hrs%209%20mins-blue?style=flat)
 
@@ -128,28 +128,28 @@ Sunday                   3291 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-TypeScript               2 hrs 13 mins       █████████████░░░░░░░░░░░░   50.55 % 
-JavaScript               1 hr 20 mins        ████████░░░░░░░░░░░░░░░░░   30.65 % 
-C#                       37 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
-Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
-SQL                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+TypeScript               1 hr 26 mins        ██████████░░░░░░░░░░░░░░░   41.64 % 
+JavaScript               1 hr 7 mins         ████████░░░░░░░░░░░░░░░░░   32.57 % 
+C#                       39 mins             █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
+Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+SQL                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
 
 🔥 Editors: 
-Antigravity IDE          2 hrs 56 mins       █████████████████░░░░░░░░   67.17 % 
-Antigravity              41 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
-VS Code                  37 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
-Antigravity Desktop      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
+Antigravity IDE          1 hr 58 mins        ██████████████░░░░░░░░░░░   57.22 % 
+Antigravity              41 mins             █████░░░░░░░░░░░░░░░░░░░░   20.04 % 
+VS Code                  39 mins             █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
+Antigravity Desktop      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
 
 💻 Operating System: 
-Mac                      4 hrs 23 mins       █████████████████████████   100.00 % 
+Mac                      3 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 58 mins (22.32%)
+⏱ AI Coding Time: 58 mins (28.45%)
 
-✍️ 0 lines written by AI, 575 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 127 lines written by hand (0.0% AI-written)
 
 🔤 42,812 Input Tokens, 2,997 Output Tokens
 
