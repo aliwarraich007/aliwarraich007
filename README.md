@@ -128,26 +128,26 @@ Sunday                   3291 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-TypeScript               1 hr 26 mins        ██████████░░░░░░░░░░░░░░░   41.64 % 
-JavaScript               1 hr 7 mins         ████████░░░░░░░░░░░░░░░░░   32.57 % 
-C#                       39 mins             █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
-Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
-SQL                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+TypeScript               1 hr 26 mins        ███████████░░░░░░░░░░░░░░   44.44 % 
+JavaScript               1 hr 7 mins         █████████░░░░░░░░░░░░░░░░   34.76 % 
+C#                       26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
+Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
+SQL                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
 
 🔥 Editors: 
-Antigravity IDE          1 hr 58 mins        ██████████████░░░░░░░░░░░   57.22 % 
-Antigravity              41 mins             █████░░░░░░░░░░░░░░░░░░░░   20.04 % 
-VS Code                  39 mins             █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
-Antigravity Desktop      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+Antigravity IDE          1 hr 58 mins        ███████████████░░░░░░░░░░   61.07 % 
+Antigravity              41 mins             █████░░░░░░░░░░░░░░░░░░░░   21.39 % 
+VS Code                  26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
+Antigravity Desktop      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
 
 💻 Operating System: 
-Mac                      3 hrs 26 mins       █████████████████████████   100.00 % 
+Mac                      3 hrs 13 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 58 mins (28.45%)
+⏱ AI Coding Time: 58 mins (30.36%)
 
 ✍️ 0 lines written by AI, 127 lines written by hand (0.0% AI-written)
 
@@ -179,5 +179,5 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on December 24, 2026 UTC
+ Last Updated on December 25, 2026 UTC
 <!--END_SECTION:waka-->
