@@ -95,9 +95,9 @@ Have a project in mind? I'm open to freelance and contract work.
 ## Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C530%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C531%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-10%20hrs%201%20min-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-10%20hrs%2025%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-37.95%20million%20lines%20of%20code-blue?style=flat)
 
@@ -128,43 +128,43 @@ Sunday                   3313 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-TypeScript               2 hrs 44 mins       ████████████████████░░░░░   79.70 % 
-JavaScript               34 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
-Bash                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
-CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+TypeScript               3 hrs 7 mins        █████████████████░░░░░░░░   66.67 % 
+JavaScript               43 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
+Python                   16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
+TOML                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
+Go                       9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
 
 🔥 Editors: 
-Antigravity IDE          1 hr 56 mins        ██████████████░░░░░░░░░░░   56.28 % 
-VS Code                  49 mins             ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
-Antigravity              21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-Codex Vscode             16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
-Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+Antigravity IDE          2 hrs 9 mins        ████████████░░░░░░░░░░░░░   46.07 % 
+VS Code                  1 hr 39 mins        █████████░░░░░░░░░░░░░░░░   35.39 % 
+Codex Vscode             28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+Antigravity              21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
+Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
 
 💻 Operating System: 
-Mac                      3 hrs 26 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 41 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 51 mins (25.09%)
+⏱ AI Coding Time: 1 hr 15 mins (26.96%)
 
-✍️ 0 lines written by AI, 121 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 180 lines written by hand (0.0% AI-written)
 
-🔤 80,385 Input Tokens, 12,457 Output Tokens
+🔤 102,723 Input Tokens, 22,771 Output Tokens
 
-💵 $1.59 Estimated AI Cost This Week
+💵 $2.42 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 11 AI Prompts
+🧠 4 AI Sessions, 14 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 958 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📄 Detailed Prompter — average 1,086 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
